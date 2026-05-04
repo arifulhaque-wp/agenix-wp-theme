@@ -1,0 +1,26 @@
+[
+    {
+        "id": "demo-1",
+        "title": "Agenix Demo 1",
+        "description": "Default demo with homepage and blog.",
+        "type": "local",
+        "file": "demos/demo-data.zip",
+        "preview": "previews/demo-1.png"
+    },
+    {
+        "id": "demo-2",
+        "title": "Agenix Demo 2",
+        "description": "Portfolio demo with gallery pages.",
+        "type": "local",
+        "file": "demos/demo-data-2.zip",
+        "preview": "previews/demo-2.png"
+    },
+    {
+        "id": "demo-remote-1",
+        "title": "Remote Demo Example",
+        "description": "Remote demo hosted on your server.",
+        "type": "remote",
+        "file": "https://example.com/agenix-demos/demo-remote-1.zip",
+        "preview": "https://i0.wp.com/theme.files.wordpress.com/2023/01/solarone-feature.png"
+    }
+]

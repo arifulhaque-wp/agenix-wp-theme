@@ -1,0 +1,126 @@
+/* Base wrapper */
+.agenix-form-wrapper {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.wpcf7-form-control.wpcf7-text.wpcf7-validates-as-required:focus-visible {
+	outline: 0;
+}
+.wpcf7-form input, .wpcf7-form textarea, .wpcf7-form select {
+    outline: none;
+}
+
+/* Preset 1 Clean */
+.agenix-form-wrapper.preset-1 .wpcf7-form {
+    background: #ffffff;
+    border: 1px solid #e6e6e6;
+    padding: 18px;
+    border-radius: 6px;
+}
+
+.agenix-form-wrapper.preset-1 .wpcf7-form input[type="text"],
+.agenix-form-wrapper.preset-1 .wpcf7-form input[type="email"],
+.agenix-form-wrapper.preset-1 .wpcf7-form textarea,
+.agenix-form-wrapper.preset-1 .wpcf7-form select {
+    border: 1px solid #d1d5db;
+    padding: 10px;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.agenix-form-wrapper.preset-1 .wpcf7-submit {
+    background: #111827;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 4px;
+    border: none;
+}
+
+/* Preset 2 Minimal */
+.agenix-form-wrapper.preset-2 .wpcf7-form {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+.agenix-form-wrapper.preset-2 .wpcf7-form input[type="text"],
+.agenix-form-wrapper.preset-2 .wpcf7-form input[type="email"],
+.agenix-form-wrapper.preset-2 .wpcf7-form textarea {
+    border-bottom: 1px solid #e5e7eb;
+    padding: 8px 4px;
+    border-radius: 0;
+    width: 100%;
+}
+
+.agenix-form-wrapper.preset-2 .wpcf7-submit {
+    background: transparent;
+    color: #111827;
+    border: 1px solid #111827;
+    padding: 8px 16px;
+    border-radius: 2px;
+}
+
+/* Preset 3 Bold */
+.agenix-form-wrapper.preset-3 .wpcf7-form {
+    background: #111827;
+    color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.agenix-form-wrapper.preset-3 .wpcf7-form input[type="text"],
+.agenix-form-wrapper.preset-3 .wpcf7-form input[type="email"],
+.agenix-form-wrapper.preset-3 .wpcf7-form textarea {
+    background: #0f1724;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    width: 100%;
+}
+
+.agenix-form-wrapper.preset-3 .wpcf7-submit {
+    background: #ef4444;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: none;
+}
+
+/* Preset 4 Rounded */
+.agenix-form-wrapper.preset-4 .wpcf7-form {
+    background: #f9fafb;
+    padding: 18px;
+    border-radius: 30px;
+    border: 1px solid #eef2f7;
+}
+
+.agenix-form-wrapper.preset-4 .wpcf7-form input[type="text"],
+.agenix-form-wrapper.preset-4 .wpcf7-form input[type="email"],
+.agenix-form-wrapper.preset-4 .wpcf7-form textarea {
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #e6e9ee;
+    width: 100%;
+}
+
+.agenix-form-wrapper.preset-4 .wpcf7-submit {
+    background: #10b981;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 999px;
+    border: none;
+}
+
+/* Small responsive tweaks */
+.agenix-form-wrapper .wpcf7-form p {
+    margin-bottom: 12px;
+}
+
+.agenix-form-title {
+    margin-bottom: 12px;
+    font-size: 18px;
+    font-weight: 600;
+}

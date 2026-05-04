@@ -1,0 +1,39 @@
+/*
+Theme Name: Agenix
+Theme URI: https://wordpress.org/themes/agenix/
+Author: the studio at Agenix
+Author URI: https://agenix.com
+Description: Agenix is a modern, responsive theme designed for flexibility and ease of use. It comes with a variety of layout options and customization features to help you create a unique website. Whether you're building a blog, portfolio, or business site, Agenix provides the tools you need to make your content shine. With full support for the latest WordPress features and a focus on accessibility, Agenix is a great choice for any website.
+Requires at least: 6.4
+Tested up to: 6.9
+Requires PHP: 7.0
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: agenix
+Tags: agency, tech, elementor, responsive, minimal, performance, gutenberg, one-column, custom-colors, custom-menu, custom-logo, editor-style, featured-images, full-site-editing, block-patterns, rtl-language-support, sticky-post, threaded-comments, translation-ready, wide-blocks, block-styles, style-variations, accessibility-ready, blog, portfolio, news
+*/
+
+body {
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #0f172a;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul li a {
+	color: inherit;
+}
+
